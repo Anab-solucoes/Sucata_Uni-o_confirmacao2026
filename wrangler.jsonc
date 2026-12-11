@@ -4,15 +4,19 @@
   "main": "worker.js",
   "compatibility_date": "2026-12-10",
   "assets": {
-    "directory": "./",
+    "directory": "./public",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": [
+      "/api/*"
+    ]
   },
   "send_email": [
     {
       "name": "EMAIL",
       "destination_address": "psasucatas@gmail.com",
-      "allowed_sender_addresses": ["noreply@home.sucatauniao.com.br"]
+      "allowed_sender_addresses": [
+        "noreply@home.sucatauniao.com.br"
+      ]
     }
   ]
 }
